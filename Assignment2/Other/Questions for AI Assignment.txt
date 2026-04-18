@@ -1,0 +1,5 @@
+Questions for AI Assignment
+
+Testing:
+	- should I create unit test cases for the dataset restructuring code in my notebook?
+	- Should I create an integration test for determining how interoperable the dataset restructuring code is?
