@@ -19,15 +19,15 @@ for %%P in ("py -3.11") do (
 
 :build_env
 @rem Automatically Create venv & Install requirements.txt  
-if not exist "virtualenv\Scripts\python" (
-    %py_exe% -m venv virtualenv
+if not exist "venv\Scripts\python" (
+    %py_exe% -m venv venv
     echo Environment Made
 )
-if not exist "virtualenv\EverythingInstalled" (
+if not exist "venv\EverythingInstalled" (
     echo Installing Packages...
-    "virtualenv\Scripts\python" -m pip install --upgrade pip
-    "virtualenv/Scripts/pip" install -r requirements.txt
-    echo Success > virtualenv\EverythingInstalled
+    "venv\Scripts\python" -m pip install --upgrade pip
+    "venv/Scripts/pip" install -r requirements.txt
+    echo Success > venv\EverythingInstalled
 )
 echo Pypi Packages Installed
 
@@ -58,7 +58,7 @@ IF EXIST "./Datasets/OPIXray" (
 ) 
 
 echo Downloading runs and models from shared google drive at: https://drive.google.com/file/d/1EmsHCDuPfAmKHpvFXKYmiu7q8wdex_Ww/view
-"virtualenv/Scripts/python.exe" install_google_deps.py
+"venv/Scripts/python.exe" install_google_deps.py
 
 echo Successfully downloaded
 echo Unzipping contents

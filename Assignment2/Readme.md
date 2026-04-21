@@ -5,7 +5,7 @@
 The required python version for ensuring compatability with the pypi packages is:
 Python 3.11.0
 
-I have created a bat file automatically creates an virtual environment & installs the requirements.txt recursively.
+I have created a bat file that automatically creates an virtual environment & installs the requirements.txt recursively.
 Additionally, the trained runs and the used, refactored & preprocessed versions of the dataset can be automatically installed. This is made optional as can take upto 35 minutes. This is done with replicability & ease of future development. 
 
 
