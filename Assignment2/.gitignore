@@ -4,3 +4,5 @@
 /virtualenv
 /venv
 /FromCloud
+/my_trains
+rf-detr-nano.pth
